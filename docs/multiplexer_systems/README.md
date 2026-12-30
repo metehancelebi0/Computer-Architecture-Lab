@@ -1,6 +1,16 @@
-# Project 06 — Multiplexer System
+# 06 · Multiplexer System
+
+[All projects](../../README.md) · [Open multiplexer_systems.circ](../../multiplexer_systems.circ)
+
+![Select 10 reads I2 and sends its high bit to Y.](../../assets/illustrations/multiplexer.jpg)
 
 A multiplexer routes one of several inputs to a shared output. This project builds a 2-to-1 selector from logic gates, reuses smaller circuits in a 16-to-1 cascade, and uses an 8-to-1 multiplexer to implement a Boolean function. A separate data selector routes an entire 4-bit word.
+
+## Follow the signal
+
+Open `MUX_4to1` and raise only I2. Change `S` from `10` to `11` without touching the data pins. A CPU can use a selector like this to switch between operand sources.
+
+![S = 10 → Read I2 → Y = 1. S = 11 → Read I3 → Y = 0](../../assets/diagrams/multiplexer.svg)
 
 ## Circuit architecture
 
@@ -109,3 +119,7 @@ To reproduce a table, run the following command from the repository root with th
 ```sh
 logisim-evolution --tty table --toplevel-circuit MUX_Boolean_Function multiplexer_systems.circ
 ```
+
+---
+
+[← Encoder & Priority Encoder](../encoder_systems/README.md) · [Lab home](../../README.md) · [Demultiplexer & Three-State Systems →](../demultiplexer_systems/README.md)

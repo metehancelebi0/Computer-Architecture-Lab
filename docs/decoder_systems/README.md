@@ -1,6 +1,16 @@
-# Project 04 — Decoder System
+# 04 · Decoder System
+
+[All projects](../../README.md) · [Open decoder_systems.circ](../../decoder_systems.circ)
+
+![An enabled decoder selects D5 for address 101.](../../assets/illustrations/decoder.jpg)
 
 A binary decoder selects one output line for each input code. This Logisim-evolution project uses five circuits to demonstrate one-hot decoding, active-high enable control, and the use of decoder outputs as Boolean minterms.
+
+## Follow the signal
+
+Open `Decoder_3to8_Enable`. Set `SLCT = 101` and toggle `En`. A register bank can use this enable to prevent any register from being selected.
+
+![SLCT = 101 → En = 1 → D5 high only. SLCT = 101 → En = 0 → All outputs low](../../assets/diagrams/decoder.svg)
 
 ## Learning objectives
 
@@ -106,3 +116,7 @@ do
   logisim-evolution --tty table --toplevel-circuit "$circuit" decoder_systems.circ
 done
 ```
+
+---
+
+[← 4-bit Ripple Carry Adder](../ripple_carry_adder_4bit/README.md) · [Lab home](../../README.md) · [Encoder & Priority Encoder →](../encoder_systems/README.md)

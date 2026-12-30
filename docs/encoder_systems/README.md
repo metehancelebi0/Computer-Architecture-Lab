@@ -1,6 +1,16 @@
-# Project 05 — Encoder & Priority Encoder System
+# 05 · Encoder & Priority Encoder
+
+[All projects](../../README.md) · [Open encoder_systems.circ](../../encoder_systems.circ)
+
+![D5 encodes as 101. With D2, D5 and D7 active, D7 wins and produces 111.](../../assets/illustrations/encoder.jpg)
 
 An encoder converts an active input line into its binary index. This project implements 4-to-2 and 8-to-3 encoders with OR gates and uses Logisim's Priority Encoder component to resolve simultaneous requests. A fifth circuit places an 8-to-3 priority encoder beside a 3-to-8 decoder for integration.
+
+## Follow the signal
+
+In `Encoder_8to3`, raise D5 alone. Then try D2, D5 and D7 together in `Priority_Encoder_8to3` with `EN = 1`. The illustration calls `GS` **Valid**. A controller checks this bit before using the winning request index.
+
+![D5 only → Encoder → Y2 Y1 Y0 = 101. D2, D5, D7 → Priority  ·  EN = 1 → Y = 111   GS = 1. No requests → Priority  ·  EN = 1 → GS = 0    EO = 1](../../assets/diagrams/encoder.svg)
 
 ## Learning objectives
 
@@ -129,3 +139,7 @@ do
   logisim-evolution --tty table --toplevel-circuit "$circuit" encoder_systems.circ
 done
 ```
+
+---
+
+[← Decoder System](../decoder_systems/README.md) · [Lab home](../../README.md) · [Multiplexer System →](../multiplexer_systems/README.md)

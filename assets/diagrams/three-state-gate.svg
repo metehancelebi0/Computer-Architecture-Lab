@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="328" viewBox="0 0 1000 328">
+<title>Controlled buffer   /   active-high enable</title>
+<rect width="1000" height="328" rx="16" fill="#0b1726"/>
+<g font-family="DejaVu Sans, sans-serif"><text x="30" y="48" font-weight="bold" font-size="26" fill="#f1f5f9">Controlled buffer   /   active-high enable</text><text x="965" y="47" text-anchor="end" fill="#55dffb" font-size="18">TRACE  /  08</text>
+<g transform="translate(0 103)" text-anchor="middle" font-size="22">
+<path d="M307 0H361m-9 -8 9 8 -9 8 M635 0H689m-9 -8 9 8 -9 8" stroke="#7893ae" stroke-width="3" fill="none"/>
+<rect x="30" y="-29" width="270" height="58" rx="9" fill="#15283d"/><text x="165" y="8" fill="#bfeaff">D = 0    EN = 1</text>
+<rect x="370" y="-29" width="270" height="58" rx="9" fill="#21213f"/><text x="505" y="8" fill="#d4c4ff">Drive low</text>
+<rect x="698" y="-29" width="270" height="58" rx="9" fill="#0f3538"/><text x="833" y="8" fill="#80ffcf">Y = 0</text></g>
+<g transform="translate(0 179)" text-anchor="middle" font-size="22">
+<path d="M307 0H361m-9 -8 9 8 -9 8 M635 0H689m-9 -8 9 8 -9 8" stroke="#7893ae" stroke-width="3" fill="none"/>
+<rect x="30" y="-29" width="270" height="58" rx="9" fill="#15283d"/><text x="165" y="8" fill="#bfeaff">D = 1    EN = 1</text>
+<rect x="370" y="-29" width="270" height="58" rx="9" fill="#21213f"/><text x="505" y="8" fill="#d4c4ff">Drive high</text>
+<rect x="698" y="-29" width="270" height="58" rx="9" fill="#0f3538"/><text x="833" y="8" fill="#80ffcf">Y = 1</text></g>
+<g transform="translate(0 255)" text-anchor="middle" font-size="22">
+<path d="M307 0H361m-9 -8 9 8 -9 8 M635 0H689m-9 -8 9 8 -9 8" stroke="#7893ae" stroke-width="3" fill="none"/>
+<rect x="30" y="-29" width="270" height="58" rx="9" fill="#15283d"/><text x="165" y="8" fill="#bfeaff">D = 1    EN = 0</text>
+<rect x="370" y="-29" width="270" height="58" rx="9" fill="#21213f"/><text x="505" y="8" fill="#d4c4ff">Release</text>
+<rect x="698" y="-29" width="270" height="58" rx="9" fill="#0f3538"/><text x="833" y="8" fill="#80ffcf">Z  ·  undriven</text></g>
+</g></svg>

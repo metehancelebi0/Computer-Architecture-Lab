@@ -1,6 +1,16 @@
-# 4-bit Ripple Carry Adder
+# 03 · 4-bit Ripple Carry Adder
+
+[All projects](../../README.md) · [Open ripple_carry_adder_4bit.circ](../../ripple_carry_adder_4bit.circ)
+
+![Adding 0111 and 0001 carries through three stages to produce 1000.](../../assets/illustrations/ripple-carry-adder.jpg)
 
 This circuit adds two unsigned 4-bit operands, `A` and `B`, and a 1-bit carry-in, `Cin`. The 4-bit `Sum` holds the low four bits of the result. The 1-bit `Cout` is high when the total is 16 or greater.
+
+## Follow the signal
+
+Read each row as `Ai + Bi + incoming carry`. Work from bit 0 upward, then read the sum in reverse order, `S3…S0 = 1000`. This same carry chain can add an offset to an address.
+
+![1 + 1 + 0 → FA0   ·   bit 0 → S0 = 0    C1 = 1. 1 + 0 + 1 → FA1   ·   bit 1 → S1 = 0    C2 = 1. 1 + 0 + 1 → FA2   ·   bit 2 → S2 = 0    C3 = 1. 0 + 0 + 1 → FA3   ·   bit 3 → S3 = 1  Cout = 0](../../assets/diagrams/ripple-carry-adder.svg)
 
 ## Circuit hierarchy
 
@@ -32,3 +42,7 @@ To reproduce the truth table, run this command from the repository root with the
 ```sh
 logisim-evolution --tty table --toplevel-circuit Ripple_Carry_Adder_Testbench ripple_carry_adder_4bit.circ
 ```
+
+---
+
+[← Full Adder](../full_adder/README.md) · [Lab home](../../README.md) · [Decoder System →](../decoder_systems/README.md)

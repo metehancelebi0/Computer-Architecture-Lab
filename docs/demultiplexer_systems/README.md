@@ -1,6 +1,16 @@
-# Project 07 — Demultiplexer & Three-State Systems
+# 07 · Demultiplexer & Three-State Systems
+
+[All projects](../../README.md) · [Open demultiplexer_systems.circ](../../demultiplexer_systems.circ) · [Three-state logic](#three-state-logic)
+
+![Select 10 sends the high input to Y2 alone.](../../assets/illustrations/demultiplexer.jpg)
 
 A demultiplexer sends one data input to the output chosen by a binary address. These circuits route either a single bit or a 4-bit word. A separate controlled buffer demonstrates how a device releases an output by entering its high-impedance state.
+
+## Follow the signal
+
+Open `DEMUX_1to4`. Hold `D` high and change `S` from `10` to `11`. The pulse moves from Y2 to Y3. Lower `D` to see why a selected destination can still read zero.
+
+![D = 1    S = 10 → Route to Y2 → 0100. D = 1    S = 11 → Route to Y3 → 1000. D = 0    S = 11 → Route to Y3 → 0000](../../assets/diagrams/demultiplexer.svg)
 
 ## Learning objectives
 
@@ -63,6 +73,12 @@ The sixteen pins on the right of the cascade are unlabeled in the schematic. The
 
 ## Three-state logic
 
+![An enabled buffer drives 0 or 1. A disabled buffer releases its output.](../../assets/illustrations/three-state-gate.jpg)
+
+Compare driving a zero with releasing a line. The distinction matters whenever more than one device can use a wire. Open `Three_State_Buffer` and leave D high while changing EN from 1 to 0.
+
+![D = 0    EN = 1 → Drive low → Y = 0. D = 1    EN = 1 → Drive high → Y = 1. D = 1    EN = 0 → Release → Z  ·  undriven](../../assets/diagrams/three-state-gate.svg)
+
 With EN high, the buffer drives Y to D. With EN low, the buffer releases Y. **Z** denotes high impedance. On an isolated output, Logisim-evolution's command-line truth table displays the undriven value as **U**. An external pull-up or pull-down can set the level on the released line.
 
 | EN | D | Expected driver state | Isolated Y in Logisim |
@@ -112,3 +128,7 @@ Logisim-evolution 5.1.0 enumerated every binary input combination of the six fun
 | **Total** | **128** | **128** |
 
 Two additional simulations checked high impedance using temporary copies with a pull-down and a pull-up on Y. With EN low, Y followed the pull in both tests for either D. With EN high, Y followed D even when the pull was in the opposite direction.
+
+---
+
+[← Multiplexer System](../multiplexer_systems/README.md) · [Lab home](../../README.md)

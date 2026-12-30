@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="404" viewBox="0 0 1000 404">
+<title>Ripple carry   /   0111 + 0001</title>
+<rect width="1000" height="404" rx="16" fill="#0b1726"/>
+<g font-family="DejaVu Sans, sans-serif"><text x="30" y="48" font-weight="bold" font-size="26" fill="#f1f5f9">Ripple carry   /   0111 + 0001</text><text x="965" y="47" text-anchor="end" fill="#55dffb" font-size="18">TRACE  /  03</text>
+<g transform="translate(0 103)" text-anchor="middle" font-size="22">
+<path d="M307 0H361m-9 -8 9 8 -9 8 M635 0H689m-9 -8 9 8 -9 8" stroke="#7893ae" stroke-width="3" fill="none"/>
+<rect x="30" y="-29" width="270" height="58" rx="9" fill="#15283d"/><text x="165" y="8" fill="#bfeaff">1 + 1 + 0</text>
+<rect x="370" y="-29" width="270" height="58" rx="9" fill="#21213f"/><text x="505" y="8" fill="#d4c4ff">FA0   ·   bit 0</text>
+<rect x="698" y="-29" width="270" height="58" rx="9" fill="#0f3538"/><text x="833" y="8" fill="#80ffcf">S0 = 0    C1 = 1</text></g>
+<g transform="translate(0 179)" text-anchor="middle" font-size="22">
+<path d="M307 0H361m-9 -8 9 8 -9 8 M635 0H689m-9 -8 9 8 -9 8" stroke="#7893ae" stroke-width="3" fill="none"/>
+<rect x="30" y="-29" width="270" height="58" rx="9" fill="#15283d"/><text x="165" y="8" fill="#bfeaff">1 + 0 + 1</text>
+<rect x="370" y="-29" width="270" height="58" rx="9" fill="#21213f"/><text x="505" y="8" fill="#d4c4ff">FA1   ·   bit 1</text>
+<rect x="698" y="-29" width="270" height="58" rx="9" fill="#0f3538"/><text x="833" y="8" fill="#80ffcf">S1 = 0    C2 = 1</text></g>
+<g transform="translate(0 255)" text-anchor="middle" font-size="22">
+<path d="M307 0H361m-9 -8 9 8 -9 8 M635 0H689m-9 -8 9 8 -9 8" stroke="#7893ae" stroke-width="3" fill="none"/>
+<rect x="30" y="-29" width="270" height="58" rx="9" fill="#15283d"/><text x="165" y="8" fill="#bfeaff">1 + 0 + 1</text>
+<rect x="370" y="-29" width="270" height="58" rx="9" fill="#21213f"/><text x="505" y="8" fill="#d4c4ff">FA2   ·   bit 2</text>
+<rect x="698" y="-29" width="270" height="58" rx="9" fill="#0f3538"/><text x="833" y="8" fill="#80ffcf">S2 = 0    C3 = 1</text></g>
+<g transform="translate(0 331)" text-anchor="middle" font-size="22">
+<path d="M307 0H361m-9 -8 9 8 -9 8 M635 0H689m-9 -8 9 8 -9 8" stroke="#7893ae" stroke-width="3" fill="none"/>
+<rect x="30" y="-29" width="270" height="58" rx="9" fill="#15283d"/><text x="165" y="8" fill="#bfeaff">0 + 0 + 1</text>
+<rect x="370" y="-29" width="270" height="58" rx="9" fill="#21213f"/><text x="505" y="8" fill="#d4c4ff">FA3   ·   bit 3</text>
+<rect x="698" y="-29" width="270" height="58" rx="9" fill="#0f3538"/><text x="833" y="8" fill="#80ffcf">S3 = 1  Cout = 0</text></g>
+</g></svg>
